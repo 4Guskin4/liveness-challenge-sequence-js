@@ -1,0 +1,26 @@
+{
+  "name": "liveness-challenge-sequence-js",
+  "version": "0.1.0",
+  "description": "Generate a random-but-reproducible sequence of liveness challenges (blink, turn, smile) and verify the observed actions against it.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "challenges": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "liveness-detection",
+    "active-liveness",
+    "challenge-response",
+    "anti-spoofing",
+    "kyc",
+    "ekyc",
+    "face-verification"
+  ],
+  "license": "MIT"
+}
